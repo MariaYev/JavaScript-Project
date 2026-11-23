@@ -4,8 +4,143 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
+    <script src="dashboard.js" defer></script>
+    <link rel="stylesheet" href="dashboard.css">
 </head>
 <body>
-    
+    <aside class="sidebar" id="sidebar">
+        <div class="profile">
+            <div class="profile-avatar">UN</div>
+            <h3>User</h3>
+            <p>yourmail@example.com</p>
+        </div>
+
+        <nav class="navigation">
+            <a href="#" class="nav-link active"><span>My Dashboard</span></a>
+            <a href="#" class="nav-link"><span>My Accounts</span></a>
+            <a href="#" class="nav-link"><span>Benefits</span></a>
+            <a href="#" class="nav-link"><span>Insurance</span></a>
+            <a href="#" class="nav-link"><span>Services</span></a>
+            <a href="#" class="nav-link"><span>Bill Payment</span></a>
+            <a href="#" class="nav-link"><span>Mailbox</span></a>
+        </nav>
+
+        <button class="logout-button" id="logout-button">
+            ↪ <span>Log out</span>
+        </button>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main class="main-content">
+
+        <header class="top-bar">
+            <button class="menu-button" id="menu-button">☰</button>
+            <h2>Linkin Bank</h2>
+            <div class="user-icon">UN</div>
+        </header>
+
+        <section class="bank-card-section">
+
+            <div class="bank-card">
+                <div class="card-top">
+                    <span>LINKIN BANK</span>
+                    <span>VISA</span>
+                </div>
+
+                <div class="chip"></div>
+
+                <p class="card-number">0000 5678 9012 1234</p>
+
+                <div class="card-bottom">
+                    <div>
+                        <small>CARD HOLDER</small>
+                        <p>Your Name</p>
+                    </div>
+                    <div>
+                        <small>VALID THRU</small>
+                        <p>12/28</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-details">
+                <h2>My Card</h2>
+                <p>Card number: **** **** **** 1234</p>
+                <p>Card status: <span class="status">Active</span></p>
+                <p>Account type: Personal</p>
+                <p>Last updated: Today</p>
+            </div>
+
+            <div class="card-illustration">
+                    <img src="card.png" alt="Bank illustration">
+            </div>
+        </section>
+
+        <h2 class="section-title">Your account summary</h2>
+
+        <section class="dashboard-grid">
+
+            <div class="info-card">
+                <h3>Current Balance</h3>
+                <p class="amount">€2,500.00</p>
+                <small>Available balance</small>
+            </div>
+
+            <div class="info-card">
+                <h3>Credit Limit</h3>
+                <p class="amount">€5,000.00</p>
+                <small>Available: €3,500.00</small>
+                <div class="progress-bar">
+                    <div class="progress orange"></div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>Last Payment</h3>
+                <p class="amount">€150.00</p>
+                <small>Payment completed</small>
+            </div>
+
+            <div class="info-card">
+                <h3>Savings</h3>
+                <p class="amount">€1,200.00</p>
+                <small>Your savings account</small>
+                <div class="progress-bar">
+                    <div class="progress green"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="transactions">
+            <h2 class="section-title">Recent Transactions</h2>
+
+            <div class="transaction">
+                <div>
+                    <strong>Grocery Store</strong>
+                    <small>Today, 10:30</small>
+                </div>
+                <span class="expense">-€45.00</span>
+            </div>
+
+            <div class="transaction">
+                <div>
+                    <strong>Monthly Salary</strong>
+                    <small>Yesterday, 09:00</small>
+                </div>
+                <span class="income">+€2,000.00</span>
+            </div>
+
+            <div class="transaction">
+                <div>
+                    <strong>Online Shopping</strong>
+                    <small>20 Nov, 15:45</small>
+                </div>
+                <span class="expense">-€89.99</span>
+            </div>
+            <button class="details-button">See More</button>
+        </section>
+    </main>
 </body>
 </html>
