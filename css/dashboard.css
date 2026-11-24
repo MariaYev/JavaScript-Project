@@ -243,7 +243,7 @@ body {
 }
 
 .card-illustration img {
-    width: 500%;
+    width: 300%;
     max-width: 300px;
     height: 220px;
     object-fit: contain;

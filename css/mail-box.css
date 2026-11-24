@@ -1,0 +1,207 @@
+
+/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5fb;
+    color: #333344;
+}
+
+/* Main container */
+.mailbox-container {
+    min-height: 100vh;
+    padding: 35px 20px;
+}
+
+/* Header */
+.page-header {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.back-button {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #c04491;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-button:hover {
+    color: #a83280;
+}
+
+.page-header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.page-header p {
+    color: #9993a1;
+    font-size: 15px;
+}
+
+/* Mailbox card */
+.mailbox-card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #f7e5ef;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(180, 90, 145, 0.07);
+}
+
+/* Mailbox heading */
+.mailbox-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.mailbox-heading h2 {
+    margin-bottom: 7px;
+    font-size: 21px;
+}
+
+.mailbox-heading p {
+    color: #9993a1;
+    font-size: 13px;
+}
+
+/* Mark all button */
+.mark-all-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fff0f8;
+    color: #c04491;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.mark-all-button:hover {
+    background-color: #f8dced;
+}
+
+/* Message list */
+.message {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 10px;
+    border-bottom: 1px solid #f4eaf0;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+.message:hover {
+    background-color: #fffafd;
+}
+
+.message.unread {
+    background-color: #fff8fc;
+}
+
+.message-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: #fff0f8;
+    font-size: 21px;
+}
+
+.message-content {
+    flex: 1;
+}
+
+.message-content h3 {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.message-content p {
+    margin-bottom: 7px;
+    color: #777181;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.message-content small {
+    color: #aaa2ae;
+    font-size: 11px;
+}
+
+.unread-dot {
+    width: 9px;
+    height: 9px;
+    min-width: 9px;
+    border-radius: 50%;
+    background-color: #e77abe;
+}
+
+/* Empty mailbox message */
+.empty-message {
+    display: none;
+    padding: 25px 0;
+    text-align: center;
+    color: #9993a1;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #9993a1;
+    font-size: 12px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .mailbox-container {
+        padding: 25px 15px;
+    }
+
+    .mailbox-card {
+        padding: 20px 15px;
+    }
+
+    .mailbox-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .message {
+        gap: 10px;
+        padding: 16px 5px;
+    }
+
+    .message-icon {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        font-size: 18px;
+    }
+
+    .message-content h3 {
+        font-size: 14px;
+    }
+
+    .message-content p {
+        font-size: 12px;
+    }
+}

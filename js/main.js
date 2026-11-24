@@ -21,14 +21,13 @@ form.addEventListener("submit", (event) => {
         return;
     }
 
-    message.textContent =
-        `Welcome, ${user}! Login is not implemented yet.`;
+    window.location.href = "/pages/dashboard.html";
 });
 
 forgotPassword.addEventListener("click", () => {
-    window.location.href = "password-recovery.html";
+    window.location.href = "/pages/password-recovery.html";
 });
 
 registerButton.addEventListener("click", () => {
-    window.location.href = "register.html";
+    window.location.href = "/pages/register.html";
 });

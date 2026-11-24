@@ -23,5 +23,5 @@ registerForm.addEventListener("submit", function(event) {
         return;
     }
 
-    message.textContent = "Registration successful! (Demo only)";
+    window.location.href = "/pages/dashboard.html";
 });

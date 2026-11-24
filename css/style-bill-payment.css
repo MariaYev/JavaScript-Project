@@ -1,0 +1,160 @@
+
+/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5fb;
+    color: #333344;
+}
+
+/* Main container */
+.payment-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 35px 20px;
+}
+
+/* Header */
+.page-header {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.back-button {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #c04491;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-button:hover {
+    color: #a83280;
+}
+
+.page-header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+    color: #333344;
+}
+
+.page-header p {
+    color: #9993a1;
+    font-size: 15px;
+}
+
+/* Payment card */
+.payment-card {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: white;
+    border: 1px solid #f7e5ef;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(180, 90, 145, 0.08);
+}
+
+.payment-card h2 {
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    color: #9993a1;
+    font-size: 14px;
+}
+
+/* Form */
+#payment-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#payment-form label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #555064;
+}
+
+#payment-form input,
+#payment-form select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #eadce5;
+    border-radius: 9px;
+    background-color: #fffafd;
+    color: #333344;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#payment-form input:focus,
+#payment-form select:focus {
+    border-color: #e77abe;
+    box-shadow: 0 0 0 3px rgba(231, 122, 190, 0.12);
+}
+
+/* Pay button */
+.pay-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 9px;
+    background-color: #e77abe;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.pay-button:hover {
+    background-color: #d965ad;
+    transform: translateY(-2px);
+}
+
+.pay-button:active {
+    transform: translateY(0);
+}
+
+/* Payment message */
+#payment-message {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.success {
+    color: #20ae72;
+}
+
+.error {
+    color: #d65b70;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .payment-container {
+        padding: 25px 15px;
+    }
+
+    .payment-card {
+        padding: 25px 20px;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+}
