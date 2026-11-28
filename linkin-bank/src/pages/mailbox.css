@@ -1,0 +1,133 @@
+
+.mailbox-page {
+    min-height: 100vh;
+    padding: 35px;
+    background-color: #fff5fb;
+    color: #333344;
+}
+
+.mailbox-header {
+    margin-bottom: 30px;
+}
+
+.mailbox-header h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.mailbox-header p {
+    color: #9993a1;
+    font-size: 15px;
+}
+
+.mailbox-container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 25px;
+}
+
+.message-list,
+.message-content {
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #f7e5ef;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(180, 90, 145, 0.06);
+}
+
+.message-list h2,
+.message-content h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.message-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 10px;
+    border-bottom: 1px solid #f1e8ee;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.message-item:hover {
+    background-color: #fff5fb;
+}
+
+.message-item.unread {
+    background-color: #fff8fc;
+}
+
+.message-item.selected {
+    background-color: #ffedf7;
+}
+
+.message-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.message-info strong {
+    font-size: 14px;
+}
+
+.message-info span {
+    font-size: 14px;
+    color: #555064;
+}
+
+.message-info small {
+    color: #9993a1;
+    font-size: 12px;
+}
+
+.delete-message {
+    border: none;
+    background: transparent;
+    color: #d65b70;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.message-content {
+    min-height: 250px;
+}
+
+.message-sender,
+.message-date {
+    margin-bottom: 10px;
+    color: #9993a1;
+    font-size: 13px;
+}
+
+.message-text {
+    margin-top: 25px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.select-message,
+.empty-mailbox {
+    color: #9993a1;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+@media (max-width: 768px) {
+    .mailbox-page {
+        padding: 25px 15px;
+    }
+
+    .mailbox-container {
+        grid-template-columns: 1fr;
+    }
+
+    .message-list,
+    .message-content {
+        padding: 20px;
+    }
+}

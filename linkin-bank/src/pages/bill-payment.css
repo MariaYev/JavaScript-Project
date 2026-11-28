@@ -1,5 +1,3 @@
-
-/* General styles */
 * {
     margin: 0;
     padding: 0;
@@ -29,9 +27,14 @@ body {
 .back-button {
     display: inline-block;
     margin-bottom: 20px;
+    padding: 0;
+    border: none;
+    background: transparent;
     color: #c04491;
+    font-family: inherit;
     text-decoration: none;
     font-size: 15px;
+    cursor: pointer;
 }
 
 .back-button:hover {
@@ -129,7 +132,8 @@ body {
 }
 
 /* Payment message */
-#payment-message {
+.success,
+.error {
     margin-top: 18px;
     text-align: center;
     font-size: 14px;

@@ -1,0 +1,120 @@
+.transactions-page {
+    padding: 30px;
+    min-height: 100vh;
+    background: #fff5fb;
+    color: #333344;
+}
+
+.transactions-header {
+    margin-bottom: 30px;
+}
+
+.transactions-header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.transactions-header p {
+    color: #777;
+    font-size: 14px;
+}
+
+.transactions-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.transactions-controls input,
+.transactions-controls select {
+    padding: 12px 15px;
+    border: 1px solid #e5d5e0;
+    border-radius: 10px;
+    background: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.transactions-controls input {
+    flex: 1;
+}
+
+.transactions-controls input:focus,
+.transactions-controls select:focus {
+    border-color: #e58bb8;
+}
+
+.transactions-list {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.transactions-list h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5px;
+    border-bottom: 1px solid #f1e8ee;
+}
+
+.transaction-item:last-child {
+    border-bottom: none;
+}
+
+.transaction-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.transaction-info strong {
+    font-size: 15px;
+}
+
+.transaction-info small {
+    color: #999;
+    font-size: 13px;
+}
+
+.transaction-item .income {
+    color: #269b69;
+    font-weight: 600;
+}
+
+.transaction-item .expense {
+    color: #dc647d;
+    font-weight: 600;
+}
+
+.no-transactions {
+    padding: 20px 0;
+    color: #999;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .transactions-page {
+        padding: 20px 15px;
+    }
+
+    .transactions-controls {
+        flex-direction: column;
+    }
+
+    .transactions-controls input,
+    .transactions-controls select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .transactions-list {
+        padding: 18px;
+    }
+}
