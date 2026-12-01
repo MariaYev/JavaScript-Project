@@ -1,0 +1,126 @@
+
+.transfer-container {
+    min-height: 100vh;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background-color: #fff5fb;
+    font-family: Arial, sans-serif;
+    color: #333344;
+}
+
+.transfer-header {
+    max-width: 500px;
+    margin: 0 auto 25px;
+}
+
+.transfer-header h1 {
+    margin: 20px 0 8px;
+    color: #1e293b;
+    font-size: 28px;
+}
+
+.transfer-header p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+
+.transfer-back-button {
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #c04491;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.transfer-back-button:hover {
+    text-decoration: underline;
+}
+
+.transfer-card {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px solid #f1e0eb;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.transfer-card h2 {
+    margin: 0 0 8px;
+    font-size: 21px;
+}
+
+.transfer-subtitle {
+    margin: 0 0 25px;
+    color: #999;
+    font-size: 13px;
+}
+
+.transfer-form div {
+    margin-bottom: 18px;
+}
+
+.transfer-form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #444;
+    font-size: 14px;
+}
+
+.transfer-form input {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #e5d5e0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.transfer-form input:focus {
+    outline: none;
+    border-color: #e58bb8;
+    box-shadow: 0 0 4px rgba(229, 139, 184, 0.3);
+}
+
+.send-money-button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f75fe8;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.send-money-button:hover {
+    background-color: #e649d5;
+}
+
+.transfer-form .success {
+    margin-top: 15px;
+    color: #269b69;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.transfer-form .error {
+    margin-top: 15px;
+    color: #dc647d;
+    font-size: 14px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .transfer-card {
+        padding: 22px;
+    }
+}

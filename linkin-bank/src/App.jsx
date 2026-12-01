@@ -9,6 +9,8 @@ import Transactions from './pages/Transactions';
 import BillPayment from './pages/BillPayment';
 import Services from './pages/Services';
 import Mailbox from './pages/Mailbox';
+import MoneyTransfer from './pages/MoneyTransfer';
+
 
 function App() {
   return (
@@ -24,6 +26,7 @@ function App() {
       <Route path="/bill-payment" element={<BillPayment />} />
       <Route path="/services" element={<Services />} />
       <Route path="/mailbox" element={<Mailbox />} />
+      <Route path="/money-transfer" element={<MoneyTransfer />} />
 
       <Route path="*" element={<Navigate to="/login" replace />} />
     </Routes>

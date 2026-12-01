@@ -1,9 +1,12 @@
 import { useState } from 'react';
 import './transactions.css';
+import { useNavigate } from 'react-router-dom';
 
 function Transactions() {
+  const navigate = useNavigate();
   const [search, setSearch] = useState('');
   const [filter, setFilter] = useState('all');
+
 
   const transactions = [
     {
@@ -70,10 +73,19 @@ function Transactions() {
   return (
     <main className="transactions-page">
       <header className="transactions-header">
-        <h1>Transactions</h1>
-        <p>View and manage your recent transactions.</p>
-      </header>
+        <div className="transactions-title">
+          <h1>Transactions</h1>
+          <p>View and manage your recent transactions.</p>
+        </div>
 
+        <button
+          type="button"
+          className="transfer-button"
+          onClick={() => navigate('/money-transfer')}
+        >
+          Transfer Money →
+        </button>
+      </header>
       <section className="transactions-controls">
         <input
           type="text"
